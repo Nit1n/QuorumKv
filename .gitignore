@@ -1,0 +1,28 @@
+/dev.md
+/client.py
+/QUORUMKV_GUIDE.html
+/WAL_IMPLEMENTATION.md
+
+# CMake build output
+/build/
+/cmake-build-*/
+
+# Generated CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+
+# Runtime data
+*.wal
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Local agent customizations
+.github/agents/
